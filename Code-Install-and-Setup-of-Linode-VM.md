@@ -60,5 +60,6 @@ To get `rvm use 2.7.2` to work I had to open the shell with `--login` option
 `# gem --version` => 3.3.24
 
 `# irb --version` => irb 1.2.6 (2020-09-14)
+
 `# bundler --version` => Bundler version 2.3.24
 
