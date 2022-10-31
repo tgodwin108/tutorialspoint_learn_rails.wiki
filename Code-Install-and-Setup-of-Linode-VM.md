@@ -44,8 +44,7 @@ To get `rvm use 2.7.2` to work I had to open the shell with `--login` option
   * `/bin/bash --login`
 
 ## Verify Ruby install
-`root@localhost:~# which ruby`
-`/usr/share/rvm/rubies/ruby-2.7.2/bin/ruby`
-`root@localhost:~# ruby --version`
-`ruby 2.7.2p137 (2020-10-01 revision 5445e04352) [x86_64-linux]`
+`root@localhost:~# which ruby` => /usr/share/rvm/rubies/ruby-2.7.2/bin/ruby
+
+`root@localhost:~# ruby --version` => ruby 2.7.2p137 (2020-10-01 revision 5445e04352) [x86_64-linux]
 
