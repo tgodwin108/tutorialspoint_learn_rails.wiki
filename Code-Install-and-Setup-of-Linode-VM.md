@@ -30,11 +30,11 @@ You can uninstall RVM with the command:
 * `rvm implode`
 
 ## Install Ruby
-I wanted to install a newer version of ruby. I had 2.6.6 and wanted to install 2.7.2. When I used the command `rvm install 2.7` I got an error. I think the problem was that RVM needed a specific version of openssl to build parts of ruby 2.7.2. I ran this command `rvm pkg install openssl` and was told to use the `autolibs`option and not `pkg` option.
+I wanted to install 2.7.2. When I used the command `rvm install 2.7` I got an error. I think the problem was that RVM needed a specific version of openssl to build parts of ruby 2.7.2. I ran this command `rvm pkg install openssl` and was told to use the `autolibs`option and not `pkg` option.
 
 However, when I used the `autolibs` option, I still got an error:
-* `rvm install 2.7`. => ERROR
-* `rvm install --autolibs=packages 2.7` => ERROR
+* `rvm install 2.7`. => ERROR => `didn't save error message`
+* `rvm install --autolibs=packages 2.7` => ERROR => `didn't save error message`
 
 These two seemed to work: 
 * `rvm pkg install openssl`
@@ -50,9 +50,9 @@ To get `rvm use 2.7.2` to work I had to open the shell with `--login` option
 
 `# gem --version` => 3.0.9
 
-`# irb --version` => ERROR 
+`# irb --version` => ERROR => `ruby-2.1.7: kernel_gem.rb:67:in `synchronize': deadlock; recursive locking (ThreadError)`
 
-`# bundler --version` => ERROR 
+`# bundler --version` => ERROR => `ruby-2.1.7: kernel_gem.rb:67:in `synchronize': deadlock; recursive locking (ThreadError)`
 
 ### Google error, get fix
 `gem update --system` => install new version of gem and bundler
