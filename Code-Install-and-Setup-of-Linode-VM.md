@@ -8,7 +8,7 @@ I did this setup using the `Visual Studio Code` IDE and it's remote development 
 * `sudo apt autoclean`
 
 ## Install RVM
-Using the [RVM Install](https://rvm.io/rvm/install) page, I was directed to [this GitHub page](https://github.com/rvm/ubuntu_rvm) for instructions on how to install RVM on Ubuntu Linux. This install adds RVM for all users on the Linux system. Here are the steps I did:
+Using the [RVM Install](https://rvm.io/rvm/install) page, I was directed to [this GitHub page](https://github.com/rvm/ubuntu_rvm) for instructions on how to install RVM on Ubuntu Linux. This will add RVM as a Linux Ubuntu package. This install makes RVM available for all users on the Linux system. Here are the steps I did:
 * `gpg --keyserver hkp://pgp.mit.edu --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB`
 * `apt-get install software-properties-common`
 * `apt-add-repository -y ppa:rael-gc/rvm`
