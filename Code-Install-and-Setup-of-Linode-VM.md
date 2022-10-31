@@ -2,6 +2,7 @@ I did this setup using the `Visual Studio Code` IDE and it's remote development 
 
 ## Install Prerequisite Dependancies
 In order for Ruby and Rails to run on a system, we need certain libraries and executables. For Linux, you install these with the following command: 
+
 `yum install -y git-core zlib zlib-devel gcc-c++ patch readline readline-devel libyaml-devel libffi-devel openssl-devel make bzip2 autoconf automake libtool bison curl sqlite-devel`
 
 I am running all of this as the ROOT user. If you are not the ROOT user, you needed to add `sudo` to these commands.
