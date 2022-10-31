@@ -8,7 +8,7 @@ I did this setup using the `Visual Studio Code` IDE and it's remote development 
 * `sudo apt autoclean`
 
 ## Install RVM
-Using the [RVM Install](https://rvm.io/rvm/install) page, I was directed to [this GitHub page](https://github.com/rvm/ubuntu_rvm) for instructions on how to install RVM on Ubuntu Linux. Here are the steps I did:
+Using the [RVM Install](https://rvm.io/rvm/install) page, I was directed to [this GitHub page](https://github.com/rvm/ubuntu_rvm) for instructions on how to install RVM on Ubuntu Linux. This install adds RVM for all users on the Linux system. Here are the steps I did:
 * `gpg --keyserver hkp://pgp.mit.edu --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB`
 * `apt-get install software-properties-common`
 * `apt-add-repository -y ppa:rael-gc/rvm`
@@ -19,8 +19,12 @@ Using the [RVM Install](https://rvm.io/rvm/install) page, I was directed to [thi
 I need to figure out how to get the Visual Studio Code to open a terminal as a login session. Until I do that, I will need to
 `/bin/bash --login`
 
-Update RVM to the latest version with this command
+### Update RVM
+Normally you run this command to update RVM to the latest version:
 * `rvm get stable`
+
+However, this install method added RVM as a Linux Ubuntu package, so the update is part of the system update. If, for some reason, you need to move to a newer version of RVM, you can run this command: 
+* `rvmsudo rvm get master`
 
 You can uninstall RVM with the command:
 * `rvm implode`
