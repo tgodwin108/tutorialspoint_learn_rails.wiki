@@ -1,5 +1,5 @@
+I did this setup using the `Visual Studio Code` IDE and it's remote development environment. 
 
-# Linode VM Setup
 ## Update Linux libs
  I am running all of this as the ROOT user. I usually create the `~/bin/update.sh` script with these commands:
 * `sudo apt upgrade`
