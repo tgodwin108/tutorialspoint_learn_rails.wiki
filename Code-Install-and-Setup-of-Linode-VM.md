@@ -44,7 +44,21 @@ To get `rvm use 2.7.2` to work I had to open the shell with `--login` option
   * `/bin/bash --login`
 
 ## Verify Ruby install
-`root@localhost:~# which ruby` => /usr/share/rvm/rubies/ruby-2.7.2/bin/ruby
+`# which ruby` => /usr/share/rvm/rubies/ruby-2.7.2/bin/ruby
 
-`root@localhost:~# ruby --version` => ruby 2.7.2p137 (2020-10-01 revision 5445e04352) [x86_64-linux]
+`# ruby --version` => ruby 2.7.2p137 (2020-10-01 revision 5445e04352) [x86_64-linux]
+
+`# gem --version` => 3.0.9
+
+`# irb --version` => ERROR 
+
+`# bundler --version` => ERROR 
+
+### Google error, get fix
+`gem update --system` => install new version of gem and bundler
+
+`# gem --version` => 3.3.24
+
+`# irb --version` => irb 1.2.6 (2020-09-14)
+`# bundler --version` => Bundler version 2.3.24
 
