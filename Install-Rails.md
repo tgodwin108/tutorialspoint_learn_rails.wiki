@@ -6,7 +6,9 @@ but golly gee, there sure are lots of other issues with installing [Rails](https
 Almost every web page about installing Rails on Linux has a list of packages to install to get a successful Rails system. How do I know what is needed for which version of Rails? Installing Ruby also has a list of packages to install. How do I keep these straight? Does it matter? 
 
 Here are some lists of packages to install and where they come from...
+
 [page](https://serverspace.io/support/help/install-ruby-on-rails-ubuntu-20-04)
+
 packages: ```sudo apt-get install zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev software-properties-common libffi-dev nodejs yarn -y```
 
 ## Rails needs a Database
