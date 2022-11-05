@@ -69,7 +69,8 @@ As a part of any setup, you need to verify the tools you installed. Here are the
 `# bundler --version` => ERROR => `ruby-2.1.7: kernel_gem.rb:67:in `synchronize': deadlock; recursive locking (ThreadError)`
 
 ### OOPS - Check showed a bug
-As I was checking the versions of the Ruby tools, I got an error for `irb` and `bundler` utilities. I did a Google search and found this fix: 
+As I was checking the versions of the Ruby tools, I got an error for `irb` and `bundler` utilities. I did a Google search and found this fix:
+ 
 `gem update --system` => install new version of gem and bundler
 
 ### Ruby version
