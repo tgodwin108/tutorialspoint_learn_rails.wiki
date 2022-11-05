@@ -6,4 +6,6 @@ Found a simple tutorial that didn't seem to worry about the version of Ruby or R
 
 [Setup of Linode VM](https://github.com/tgodwin108/tutorialspoint_learn_rails/wiki/Linode-VM-Setup)
 
-[Ruby Install](https://github.com/tgodwin108/tutorialspoint_learn_rails/wiki/Ruby-Install)
+[Install Ruby](https://github.com/tgodwin108/tutorialspoint_learn_rails/wiki/Ruby-Install)
+
+[Install Rails](https://github.com/tgodwin108/tutorialspoint_learn_rails/wiki/Install-Rails)
