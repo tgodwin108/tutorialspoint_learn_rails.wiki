@@ -477,7 +477,7 @@ Appending: pin_all_from "app/javascript/controllers", under: "controllers"
       append  config/importmap.rb
 ```
 
-### launch server - 'rails server -b 45.33.12.57'
+## Launch Server - 'rails server -b 45.33.12.57'
 ```
 # cd demo
 
