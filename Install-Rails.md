@@ -26,13 +26,17 @@ Here are some pages I found that seem to do a good job documenting options:
 * Rails needs `node.js` - [nodejs.org](https://nodejs.org/en/)
 * Rails needs `yarn` - [yarnpkg.com](https://yarnpkg.com)
 
-Here are some commands to install `node.js` and `yarn` on Ubuntu Linux. Theses commands come from [here](https://serverspace.io/support/help/install-ruby-on-rails-ubuntu-20-04). The second command adds the YARN distribution repository (aka distro server) to the Ubuntu package management system. 
+Here are some commands to install `node.js` and `yarn` on Ubuntu Linux. These commands come from my review of the different web sites listed as reference. The first commands add the YARN distribution repositories (aka distro server) to the Ubuntu package management system. 
 ```
-apt-get install -y nodejs
+sudo apt install curl
+curl -sL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
 
-curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add - 
+curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
 
-apt-get install -y yarn
+apt install -y nodejs
+
+apt install -y yarn
 ```
 
 It looks like my Linode server already has `node.js` and `yarn`
