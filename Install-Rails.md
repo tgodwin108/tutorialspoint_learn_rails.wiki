@@ -18,10 +18,6 @@ Here are some lists of packages to install and where they come from...
 > * MySQL - [www.mysql.com](https://www.mysql.com)
 > * PostgreSQL - [www.postgresql.org](https://www.postgresql.org)
 
-Here are some pages I found that seem to do a good job documenting options:
-* [this](https://gorails.com/setup/ubuntu/22.04) looked to have a great pick and choose menu to guide installing Rails
-* [this](https://www.howtoforge.com/tutorial/ubuntu-ruby-on-rails/) looked like a good page for installation with PostgreSQL DB
-
 ## Rails needs JavaScript - why?
 * Rails needs `node.js` - [nodejs.org](https://nodejs.org/en/)
 * Rails needs `yarn` - [yarnpkg.com](https://yarnpkg.com)
@@ -56,3 +52,14 @@ The second thing is that this tutorial uses the PostgreSQL database. For simplic
 It looks like my Linode server already has `sqlite3` installed:
 
 `# sqlite3 --version` => 3.37.2 2022-01-06 13:25:41 872ba256cbf61d9290b571c0e6d82a20c224ca3ad82971edc46b29818d5dalt1
+
+
+
+
+___
+# Reference Web-Sites
+
+Here are some pages I found that seem to do a good job documenting options for installing Rails on Ubuntu Linux:
+* [this](https://gorails.com/setup/ubuntu/22.04) looked to have a great pick and choose menu to guide installing Rails
+* [this](https://www.howtoforge.com/tutorial/ubuntu-ruby-on-rails/) looked like a good page for installation with PostgreSQL DB
+
