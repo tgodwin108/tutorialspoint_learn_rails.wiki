@@ -5,7 +5,10 @@ but golly gee, there sure are lots of other issues with installing rails
 * Rails needs `node.js` - why?
 * Rails needs `yarn` - why?
 * Rails needs a database
-> * SQLLite
-> * MySQL
-> * Postgresql - See [this](https://www.howtoforge.com/tutorial/ubuntu-ruby-on-rails/) page for installation with Postgres DB
+> * SQLite - [www.sqlite.org](https://www.sqlite.org/index.html)
+> * MySQL - [www.mysql.com](https://www.mysql.com)
+> * PostgreSQL - [https://www.postgresql.org](https://www.postgresql.org)
 
+As this wiki is about following a specific tutorial, I will install Rails using the steps (and versions) they document. Read that documentation [here](https://www.tutorialspoint.com/ruby-on-rails/rails-installation.htm) 
+
+However,[this](https://www.howtoforge.com/tutorial/ubuntu-ruby-on-rails/) looked like a good page for installation with PostgreSQL DB
