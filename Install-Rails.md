@@ -17,7 +17,7 @@ However, here are some pages I found that seem to do a good job documenting opti
 * [this](https://gorails.com/setup/ubuntu/22.04) looked to have a great pick and choose menu to guide installing Rails
 * [this](https://www.howtoforge.com/tutorial/ubuntu-ruby-on-rails/) looked like a good page for installation with PostgreSQL DB
 
-Here are some commands to install `node.js` and `yarn` on Ubuntu Linux. Theses commands come from [here](https://serverspace.io/support/help/install-ruby-on-rails-ubuntu-20-04). The second command adds the YARN distro server to the Ubuntu package management system. 
+Here are some commands to install `node.js` and `yarn` on Ubuntu Linux. Theses commands come from [here](https://serverspace.io/support/help/install-ruby-on-rails-ubuntu-20-04). The second command adds the YARN distribution repository (aka distro server) to the Ubuntu package management system. 
 ```
 apt-get install -y nodejs
 
