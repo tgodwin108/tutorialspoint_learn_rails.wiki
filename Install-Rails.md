@@ -7,7 +7,7 @@ but golly gee, there sure are lots of other issues with installing [Rails](https
 * Rails needs a database
 > * SQLite - [www.sqlite.org](https://www.sqlite.org/index.html)
 > * MySQL - [www.mysql.com](https://www.mysql.com)
-> * PostgreSQL - [https://www.postgresql.org](https://www.postgresql.org)
+> * PostgreSQL - [www.postgresql.org](https://www.postgresql.org)
 
 As this wiki is about following a specific tutorial, I will install Rails using the steps (and versions) they document. Read that documentation [here](https://www.tutorialspoint.com/ruby-on-rails/rails-installation.htm) 
 
