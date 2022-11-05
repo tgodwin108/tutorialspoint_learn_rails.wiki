@@ -55,9 +55,12 @@ It looks like my Linode server already has `sqlite3` installed:
 
 
 ## Install Rails 4.2.4
-The tutorial gives this command to install Rails version 4.2.4
+The tutorial gives this command to install [Rails version 4.2.4](https://guides.rubyonrails.org/v4.2/)
+
+`# gem install rails -v 4.2.4
+
+Here is the output from the command
 ```
-# gem install rails -v 4.2.4
 Fetching rack-1.6.13.gem
 Fetching sprockets-4.1.1.gem
 Fetching concurrent-ruby-1.1.10.gem
