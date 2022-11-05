@@ -73,3 +73,7 @@ As I was checking the versions of the Ruby tools, I got an error for `irb` and `
 
 `# bundler --version` => Bundler version 2.3.24
 
+### No Documentation for GEMS
+To save space on your hard drive, you can configure an option so Ruby Gems are installed without any documentation. This option is configured like this:
+
+`#  echo "gem: --no-document" > ~/.gemrc`
