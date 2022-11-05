@@ -62,5 +62,5 @@ ___
 Here are some pages I found that seem to do a good job documenting options for installing Rails on Ubuntu Linux:
 * [this](https://gorails.com/setup/ubuntu/22.04) looked to have a great pick and choose menu to guide installing Rails
 * [this](https://www.howtoforge.com/tutorial/ubuntu-ruby-on-rails/) looked like a good page for installation with PostgreSQL DB
-* [this](https://serverspace.io/support/help/install-ruby-on-rails-ubuntu-20-04) looked good to pick and choose options
+* [this](https://serverspace.io/support/help/install-ruby-on-rails-ubuntu-20-04) looked good for installation with PostgreSQL DB or MySQL
 
