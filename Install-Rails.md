@@ -8,7 +8,10 @@ Almost every web page about installing Rails on Linux has a list of packages to 
 Here are some lists of packages to install and where they come from...
 
 [first](https://serverspace.io/support/help/install-ruby-on-rails-ubuntu-20-04)
-```sudo apt-get install zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev software-properties-common libffi-dev nodejs yarn -y```
+```sudo apt install zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev software-properties-common libffi-dev nodejs yarn -y```
+
+[second](https://www.howtoforge.com/tutorial/ubuntu-ruby-on-rails/)
+```sudo apt install gnupg2 apt-transport-https curl it-core zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev software-properties-common libffi-dev nodejs yarn -y```
 
 ## Rails needs a Database
 > * SQLite - [www.sqlite.org](https://www.sqlite.org/index.html)
