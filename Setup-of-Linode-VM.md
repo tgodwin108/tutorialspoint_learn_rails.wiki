@@ -67,7 +67,7 @@ As a part of any setup, you need to verify the tools you installed. Here are the
 ### Google error, get fix
 `gem update --system` => install new version of gem and bundler
 
-### Final versions
+### Ruby version
 `# ruby --version` => ruby 2.7.2p137 (2020-10-01 revision 5445e04352) [x86_64-linux]
 
 `# irb --version` => irb 1.2.6 (2020-09-14)
@@ -75,4 +75,8 @@ As a part of any setup, you need to verify the tools you installed. Here are the
 `# gem --version` => 3.3.24
 
 `# bundler --version` => Bundler version 2.3.24
+
+### Linux OS version
+
+`# cat /etc/os-release`
 
