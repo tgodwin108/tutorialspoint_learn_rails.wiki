@@ -25,7 +25,7 @@ I ran this command to get the RVM version
 
 `# rvm --version`
 
-This gave me the version, but also a warning that RVM was not listed first in my $PATH. When I checked my path I found that Visual Studio Code had install a `bin` directory in the path. RVM said I could update the $PATH for the current session with the `rvm use ruby-2.7.2` command. When I ran that command, I saw that my $PATH had been updated and now the RVM `bin` directories were listed first. 
+This gave me the version, but also a warning that RVM was not listed first in my $PATH. When I checked my path I found that Visual Studio Code had installed a `bin` directory in the path. RVM said I could update the $PATH for the current session with the `rvm use ruby-2.7.2` command. When I ran that command, I saw that my $PATH had been updated and now the RVM `bin` directories were listed first. 
 
 `# rvm -version` => rvm 1.29.12 (manual) by Michal Papis, Piotr Kuczynski, Wayne E. Seguin [https://rvm.io]
 
