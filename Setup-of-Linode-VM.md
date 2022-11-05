@@ -15,6 +15,10 @@ For Linux, you install the 'Prerequisite Dependancies' with the following comman
 * `sudo apt autoremove`
 * `sudo apt autoclean`
 
+### Linux OS version
+
+`# cat /etc/os-release`
+
 ## Install RVM
 Using the [RVM Install](https://rvm.io/rvm/install) page, I was directed to [this GitHub page](https://github.com/rvm/ubuntu_rvm) for instructions on how to install RVM on Ubuntu Linux. This will add RVM as a Linux Ubuntu package. This install makes RVM available for all users on the Linux system. Here are the steps I did:
 * `gpg --keyserver hkp://pgp.mit.edu --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB`
@@ -76,8 +80,4 @@ As I was checking the versions of the Ruby tools, I got an error for `irb` and `
 `# gem --version` => 3.3.24
 
 `# bundler --version` => Bundler version 2.3.24
-
-### Linux OS version
-
-`# cat /etc/os-release`
 
