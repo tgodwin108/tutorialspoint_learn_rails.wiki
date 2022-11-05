@@ -10,9 +10,6 @@ Using the [RVM Install](https://rvm.io/rvm/install) page, I was directed to [thi
 * `apt-get install rvm`
 * `usermod -a -G rvm $USER`
 
-I need to figure out how to get the Visual Studio Code to open a terminal as a login session. Until I do that, I will need to
-`/bin/bash --login`
-
 ### Update RVM
 In the previous step we installed RVM as an Ubuntu Linux package. This means updates should happen with the normal Linux OS update commands (my `~/bin/update.sh` script). If, for some reason, you need to move to a newer version of RVM, you can run this command: 
 * `rvmsudo rvm get master`
@@ -22,6 +19,16 @@ The "normal" way to to update RVM to the latest version is with this command:
 
 You can uninstall RVM with the command:
 * `rvm implode`
+
+### verify RVM install
+I ran this command to get the RVM version
+
+`# rvm --version`
+
+This gave me the version, but also a warning that RVM was not listed first in my $PATH. When I checked my path I found that Visual Studio Code had install a `bin` directory in the path. RVM said I could update the $PATH for the current session with the `rvm use ruby-2.7.2` command. When I ran that command, I saw that my $PATH had been updated and now the RVM `bin` directories were listed first. 
+
+`# rvm -version` => rvm 1.29.12 (manual) by Michal Papis, Piotr Kuczynski, Wayne E. Seguin [https://rvm.io]
+
 
 ## Install Ruby
 I wanted to install 2.7.2. When I used the command `rvm install 2.7` I got an error. I think the problem was that RVM needed a specific version of openssl to build parts of ruby 2.7.2. I ran this command `rvm pkg install openssl` and was told to use the `autolibs`option and not `pkg` option.
@@ -34,8 +41,10 @@ These two commands seemed to work:
 * `rvm pkg install openssl`
 * `rvm reinstall 2.7.2 --force -C --with-openssl-dir=/usr/local/rvm/usr`
 
-To get `rvm use 2.7.2` to work I had to open the shell with `--login` option
-  * `/bin/bash --login`
+The last command to run after using RVM to install Ruby is the `rvm use` command. When I ran the command, I got an error about finding RVM. I had to run `/bin/bash --login` to re-load my $PATH variable. I guess that the `rvm use ruby-2.7.2` command might have worked. Once I fixed that RVM problem, I indicated I wanted Ruby 2.7.2 to be the default Ruby.
+
+`# rvm --default use 2.7.2`
+
 
 ## Verify Ruby install
 As a part of any setup, you need to verify the tools you installed. Here are the commands I used and I found an error. So I also document what I did to fix the error.
