@@ -475,6 +475,23 @@ Pin all controllers
 Appending: pin_all_from "app/javascript/controllers", under: "controllers"
       append  config/importmap.rb
 ```
+
+```
+# rails server -b 45.33.12.57
+=> Booting Puma
+=> Rails 7.0.4 application starting in development 
+=> Run `bin/rails server --help` for more startup options
+Puma starting in single mode...
+* Puma version: 5.6.5 (ruby 2.7.2-p137) ("Birdie's Version")
+*  Min threads: 5
+*  Max threads: 5
+*  Environment: development
+*          PID: 135295
+* Listening on http://45.33.12.57:3000
+Use Ctrl-C to stop
+```
+
+
 ___
 # Reference Web-Sites
 
