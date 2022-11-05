@@ -11,4 +11,6 @@ but golly gee, there sure are lots of other issues with installing [Rails](https
 
 As this wiki is about following a specific tutorial, I will install Rails using the steps (and versions) they document. Read that documentation [here](https://www.tutorialspoint.com/ruby-on-rails/rails-installation.htm) 
 
-However,[this](https://www.howtoforge.com/tutorial/ubuntu-ruby-on-rails/) looked like a good page for installation with PostgreSQL DB
+However, here are some pages I found that seem to do a good job documenting options:
+[this](https://gorails.com/setup/ubuntu/22.04) looked to have a great pick and choose menu to guide installing Rails
+[this](https://www.howtoforge.com/tutorial/ubuntu-ruby-on-rails/) looked like a good page for installation with PostgreSQL DB
