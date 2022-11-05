@@ -18,7 +18,7 @@ Here are some lists of packages to install and where they come from...
 > * MySQL - [www.mysql.com](https://www.mysql.com)
 > * PostgreSQL - [www.postgresql.org](https://www.postgresql.org)
 
-## Rails needs JavaScript - [why?](https://samuelmullen.com/articles/embracing-change-rails51-adopts-yarn-webpack-and-the-js-ecosystem/)
+## Rails needs JavaScript - [why-1](https://samuelmullen.com/articles/embracing-change-rails51-adopts-yarn-webpack-and-the-js-ecosystem/) [why-2](https://careers.per-angusta.com/blog/how-to-manage-your-javascript-dependencies-with-sprockets-in-2021/)
 * Rails needs `node.js` - [nodejs.org](https://nodejs.org/en/)
 * Rails needs `yarn` - [yarnpkg.com](https://yarnpkg.com)
 
