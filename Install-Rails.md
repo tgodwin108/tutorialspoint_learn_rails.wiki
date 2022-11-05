@@ -43,7 +43,7 @@ It looks like my Linode server already has `node.js` and `yarn`
 As this wiki is about following a specific tutorial, I will install Rails using the steps (and versions) they document. Read that documentation [here](https://www.tutorialspoint.com/ruby-on-rails/rails-installation.htm) 
 
 # Rails Setup from [tutorialspoint.com](https://www.tutorialspoint.com/ruby-on-rails/rails-installation.htm) 
-The first thing to note is that this tutorial installs Rails version 4.2.4. It does not have any documentation about using `node.js` or 'yarn` either. So my guess is that Rails 4.2.4 is a version that does not use/need these newer utilities.
+The first thing to note is that this tutorial installs Rails version 4.2.4. It does talk about installing `node.js`, but does not have any documentation about installing the 'yarn` package manager. So my guess is that Rails 4.2.4 is a version that does not use/need 'yarn'?
 
 The second thing is that this tutorial uses the PostgreSQL database. For simplicity, I will try to do the tutorial with the SQLite database. Here are commands to install SQLlite on Ubuntu:
 
