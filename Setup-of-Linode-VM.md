@@ -8,7 +8,7 @@ For Linux, you install the 'Prerequisite Dependancies' with the following comman
 `apt-get install git-core zlib zlib-devel gcc-c++ patch readline readline-devel libyaml-devel libffi-devel openssl-devel make bzip2 autoconf automake libtool bison curl sqlite-devel`
 
 
-## Update Linux libs
+### Update Linux libs
  I am running all of this as the ROOT user. As with any OS, you need to update the Linux OS (and libraries) with new versions (bug fixes and improvements). I usually create a `~/bin/update.sh` script. The script has these commands:
 * `sudo apt upgrade`
 * `sudo apt update -y`
