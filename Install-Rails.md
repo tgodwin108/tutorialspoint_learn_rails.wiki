@@ -210,7 +210,7 @@ sprockets-rails (3.2.2)
 /usr/share/rvm/gems/ruby-2.7.2/bin/rails
 ```
 
-## First Rails Application - 'rails new demo'
+## 'rails new demo'
 ```
 root@localhost:~/dev/tutorialspoint_learn_rails# rails new demo
       create  
@@ -477,7 +477,7 @@ Appending: pin_all_from "app/javascript/controllers", under: "controllers"
       append  config/importmap.rb
 ```
 
-## Launch Server - 'rails server -b 45.33.12.57'
+## 'rails server -b 45.33.12.57'
 ```
 # cd demo
 
