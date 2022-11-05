@@ -2,8 +2,8 @@
 
 
 but golly gee, there sure are lots of other issues with installing [Rails](https://rubyonrails.org)
-* Rails needs `node.js` - why?
-* Rails needs `yarn` - why?
+* Rails needs `node.js` - why? [nodejs.org](https://nodejs.org/en/)
+* Rails needs `yarn` - why? [yarnpkg.com](https://yarnpkg.com)
 * Rails needs a database
 > * SQLite - [www.sqlite.org](https://www.sqlite.org/index.html)
 > * MySQL - [www.mysql.com](https://www.mysql.com)
@@ -17,3 +17,4 @@ However, here are some pages I found that seem to do a good job documenting opti
 
 
 # Rails Setup from [tutorialspoint.com](https://www.tutorialspoint.com/ruby-on-rails/rails-installation.htm) 
+The first thing to note is that this tutorial installs Rails version 4.2.4. It does not have any documentation about using `node.js` or 'yarn` either. So my guess is that Rails 4.2.4 is a version that does not use/need these newer utilities.
