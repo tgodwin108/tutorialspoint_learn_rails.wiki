@@ -19,7 +19,7 @@ We use git to manage software versions, better make sure it is installed.
 
 
 ## Update Linux libs
- I am running all of this as the ROOT user. As with any OS, you need to update the Linux OS (and libraries) with new versions (bug fixes and improvements). For Ubuntu Linux, I use the `apt` package manager (Ubuntu’s Advanced Packaging Tool (APT) is a high-level command line interface for the package management system - https://ubuntu.com/server/docs/package-management). I usually create a `~/bin/update.sh` script. The script has these commands:
+ I am running all of this as the ROOT user. As with any OS, you need to update the Linux OS (and libraries) with new versions (bug fixes and improvements). For Ubuntu Linux, I use the `apt` package manager (Ubuntu’s [Advanced Packaging Tool (APT)](https://ubuntu.com/server/docs/package-management) is a high-level command line interface for the package management system). I usually create a `~/bin/update.sh` script. The script has these commands:
 * `sudo apt upgrade`
 * `sudo apt update -y`
 * `sudo apt autoremove`
