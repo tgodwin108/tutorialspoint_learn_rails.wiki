@@ -33,3 +33,11 @@ As this wiki is about following a specific tutorial, I will install Rails using 
 
 # Rails Setup from [tutorialspoint.com](https://www.tutorialspoint.com/ruby-on-rails/rails-installation.htm) 
 The first thing to note is that this tutorial installs Rails version 4.2.4. It does not have any documentation about using `node.js` or 'yarn` either. So my guess is that Rails 4.2.4 is a version that does not use/need these newer utilities.
+
+The second thing is that this tutorial uses the PostgreSQL database. For simplicity, I will try to do the tutorial with the SQLite database. Here are commands to install SQLlite on Ubuntu:
+
+`# sudo apt install libsqlite3-dev sqlite3 -y`
+
+It looks like my Linode server already has `sqlite3` installed:
+
+`# sqlite3 --version` => 3.37.2 2022-01-06 13:25:41 872ba256cbf61d9290b571c0e6d82a20c224ca3ad82971edc46b29818d5dalt1
