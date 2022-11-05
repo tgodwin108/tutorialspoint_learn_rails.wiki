@@ -54,7 +54,8 @@ It looks like my Linode server already has `sqlite3` installed:
 `# sqlite3 --version` => 3.37.2 2022-01-06 13:25:41 872ba256cbf61d9290b571c0e6d82a20c224ca3ad82971edc46b29818d5dalt1
 
 
-# Install Rails 4.2.4
+## Install Rails 4.2.4
+The tutorial gives this command to install Rails version 4.2.4
 ```
 # gem install rails -v 4.2.4
 Fetching rack-1.6.13.gem
