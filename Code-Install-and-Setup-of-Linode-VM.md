@@ -9,7 +9,7 @@ For Linux, you install the 'Prerequisite Dependancies' with the following comman
 
 
 ## Update Linux libs
- I am running all of this as the ROOT user. I usually create the `~/bin/update.sh` script with these commands:
+ I am running all of this as the ROOT user. As with any OS, you need to update the Linux OS (and libraries) with new versions (bug fixes and improvements). I usually create a `~/bin/update.sh` script. The script has these commands:
 * `sudo apt upgrade`
 * `sudo apt update -y`
 * `sudo apt autoremove`
@@ -28,11 +28,11 @@ I need to figure out how to get the Visual Studio Code to open a terminal as a l
 `/bin/bash --login`
 
 ### Update RVM
-Normally you run this command to update RVM to the latest version:
-* `rvm get stable`
-
-However, this install method added RVM as a Linux Ubuntu package, so the update is part of the system update. If, for some reason, you need to move to a newer version of RVM, you can run this command: 
+In the previous step we installed RVM as an Ubuntu Linux package. This means updates should happen with the normal Linux OS update commands (my `~/bin/update.sh` script). If, for some reason, you need to move to a newer version of RVM, you can run this command: 
 * `rvmsudo rvm get master`
+
+The "normal" way to to update RVM to the latest version is with this command:
+* `rvm get stable`
 
 You can uninstall RVM with the command:
 * `rvm implode`
@@ -44,7 +44,7 @@ However, when I used the `autolibs` option, I still got an error:
 * `rvm install 2.7`. => ERROR => `didn't save error message`
 * `rvm install --autolibs=packages 2.7` => ERROR => `didn't save error message`
 
-These two seemed to work: 
+These two commands seemed to work: 
 * `rvm pkg install openssl`
 * `rvm reinstall 2.7.2 --force -C --with-openssl-dir=/usr/local/rvm/usr`
 
