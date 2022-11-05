@@ -1,7 +1,7 @@
 `# gem install rails`
 
 
-but golly gee, there sure are lots of other issues with installing rails
+but golly gee, there sure are lots of other issues with installing [Rails](https://rubyonrails.org)
 * Rails needs `node.js` - why?
 * Rails needs `yarn` - why?
 * Rails needs a database
