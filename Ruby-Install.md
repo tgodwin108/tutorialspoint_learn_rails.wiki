@@ -7,8 +7,8 @@ Using the [RVM Install](https://rvm.io/rvm/install) page, I was directed to [thi
 * `sudo apt-get install software-properties-common`
 * `sudo apt-add-repository -y ppa:rael-gc/rvm`
 * if needed, update the Linux libs
-* `apt-get install rvm`
-* `usermod -a -G rvm $USER`
+* `sudo apt-get install rvm`
+* `sudo usermod -a -G rvm $USER`
 
 ### Update RVM
 In the previous step we installed RVM as an Ubuntu Linux package. This means updates should happen with the normal Linux OS update commands (my `~/bin/update.sh` script). If, for some reason, you need to move to a newer version of RVM, you can run this command: 
