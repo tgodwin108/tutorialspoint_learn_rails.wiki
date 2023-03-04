@@ -1,4 +1,4 @@
-Steps to add a new SUDO user to Ubuntu Linux
+## Steps to add a new user for Ubuntu Linux
 ***
 1. create a new user
 
