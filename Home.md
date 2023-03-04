@@ -9,6 +9,7 @@ Setup Ubuntu Linux VM - depends on who you are buying from...
 * atlantic.net
 
 [Add a New User](https://github.com/tgodwin108/tutorialspoint_learn_rails/wiki/New-User)
+
 [Install Ruby](https://github.com/tgodwin108/tutorialspoint_learn_rails/wiki/Ruby-Install)
 
 [Install Rails](https://github.com/tgodwin108/tutorialspoint_learn_rails/wiki/Install-Rails)
