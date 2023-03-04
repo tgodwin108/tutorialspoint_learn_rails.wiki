@@ -7,6 +7,8 @@ Found a simple tutorial that didn't seem to worry about the version of Ruby or R
 Setup Ubuntu Linux VM - depends on who you are buying from...
 * linode.com
 * atlantic.net
+Here are some general notes: [Ubuntu Linux Setup](https://github.com/tgodwin108/tutorialspoint_learn_rails/wiki/Setup-of-Ubuntu-Linux-VM)
+
 
 [Add a New User](https://github.com/tgodwin108/tutorialspoint_learn_rails/wiki/New-User)
 
