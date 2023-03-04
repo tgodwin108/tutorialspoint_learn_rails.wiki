@@ -1,6 +1,11 @@
 ## Steps to add a new user for Ubuntu Linux
 
-1. create a new user
+1. SSH into server as ROOT user
+   1. `ssh root@<HOSTNAME>`
+
+1. create a new user, you will be asked to create a password
+   1. `adduser <USERNAME>`
+
 
 1. add the user to the “sudo” group
     1. `usermod -aG sudo <USERNAME>`
@@ -28,3 +33,7 @@
    1. run a COMMAND with SUDO
       1. `sudo whoami`
 
+### Reference
+1. [add a new user](https://www.digitalocean.com/community/tutorials/how-to-create-a-new-sudo-enabled-user-on-ubuntu-22-04-quickstart)
+1. [creating local SSH keys](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-22-04)
+1. [SSH key-based authentication](https://www.digitalocean.com/community/tutorials/how-to-configure-ssh-key-based-authentication-on-a-linux-server)
