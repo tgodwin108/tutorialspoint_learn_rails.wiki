@@ -33,6 +33,9 @@
    1. run a COMMAND with SUDO
       1. `sudo whoami`
 
+1. turn off password authentication
+    1. see [documentation](https://www.digitalocean.com/community/tutorials/how-to-configure-ssh-key-based-authentication-on-a-linux-server#step-4-disabling-password-authentication-on-your-server)
+
 ### Reference
 1. [add a new user](https://www.digitalocean.com/community/tutorials/how-to-create-a-new-sudo-enabled-user-on-ubuntu-22-04-quickstart)
 1. [creating local SSH keys](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-22-04)
