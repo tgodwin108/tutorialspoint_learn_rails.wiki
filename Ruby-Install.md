@@ -1,4 +1,4 @@
-Once the Linode VM was setup. I needed a version of Ruby.  I have used the [Ruby Version Manager (RVM)](https://rvm.io) for some time, so I started with installing RMV. 
+Once the Ubuntu Linux VM was setup. I needed a version of Ruby.  I have used the [Ruby Version Manager (RVM)](https://rvm.io) for some time, so I started with installing RVM. 
 
 
 ## Install RVM
