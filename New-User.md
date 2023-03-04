@@ -12,7 +12,7 @@
 
 1. remove the need to enter password when user does SUDO
     1. as the ROOT user, create/edit a new permission file
-       1. `sudo visudo -f /etc/sudoers.d/friends`
+       1. `visudo -f /etc/sudoers.d/friends`
     1. add the following for each new user
        1. `<USERNAME> ALL=(ALL) NOPASSWD:ALL`
     1. save the file
