@@ -74,3 +74,6 @@ As a part of any setup, you need to verify the tools you installed. Here are the
 `# gem --version` => 3.3.24
 
 `# bundler --version` => Bundler version 2.3.24
+
+`# rvm env`
+`# gem env`
