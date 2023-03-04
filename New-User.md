@@ -7,12 +7,11 @@ Steps to add a new SUDO user to Ubuntu Linux
    1. become the new user
       `sudu su - <USERNAME>`
    1. add the user's public key
+
         `mkdir .ssh`
         `chmod 700 .ssh`
         `vi -f .ssh/authorized_keys`
-
         `ADD THE PUBLIC KEY and save the file`
-
         `chmod 600 .ssh/authorized_keys`
 
     1. exit from the ssh session and then try to login as the new user:
