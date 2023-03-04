@@ -1,5 +1,5 @@
 ## Steps to add a new user for Ubuntu Linux
-***
+
 1. create a new user
 
 1. add the user to the “sudo” group
