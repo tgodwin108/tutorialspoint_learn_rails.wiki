@@ -7,7 +7,7 @@ Using the [RVM Install](https://rvm.io/rvm/install) page, I was directed to [thi
 * `sudo apt-get install software-properties-common`
 * `sudo apt-add-repository -y ppa:rael-gc/rvm`
 * if needed, update the Linux libs
-* `sudo apt-get install rvm`
+* `apt-get install rvm`
 * `usermod -a -G rvm $USER`
 
 ### Update RVM
