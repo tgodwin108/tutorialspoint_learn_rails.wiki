@@ -4,7 +4,7 @@ https://www.tutorialspoint.com/ruby-on-rails/index.htm
 Found a simple tutorial that didn't seem to worry about the version of Ruby or Rails. Just wanted something with a beginning, a middle, and an end. Here is what I did to learn from this tutorial.
 
 
-Setup Linux VM - depends on who you are buying from...
+Setup Ubuntu Linux VM - depends on who you are buying from...
 * linode.com
 * atlantic.net
 
