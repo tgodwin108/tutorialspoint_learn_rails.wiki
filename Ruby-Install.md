@@ -3,11 +3,11 @@ Once the Linode VM was setup. I needed a version of Ruby.  I have used the [Ruby
 
 ## Install RVM
 Using the [RVM Install](https://rvm.io/rvm/install) page, I was directed to [this GitHub page](https://github.com/rvm/ubuntu_rvm) for instructions on how to install RVM on Ubuntu Linux. This will add RVM as a Linux Ubuntu package. This install makes RVM available for all users on the Linux system. Here are the steps I did:
-* `gpg --keyserver hkp://pgp.mit.edu --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB`
-* `apt-get install software-properties-common`
-* `apt-add-repository -y ppa:rael-gc/rvm`
+* `gpg --keyserver keyserver.ubuntu.com --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB`
+* `sudo apt-get install software-properties-common`
+* `sudo apt-add-repository -y ppa:rael-gc/rvm`
 * if needed, update the Linux libs
-* `apt-get install rvm`
+* `sudo apt-get install rvm`
 * `usermod -a -G rvm $USER`
 
 ### Update RVM
