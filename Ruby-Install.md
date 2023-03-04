@@ -75,5 +75,6 @@ As a part of any setup, you need to verify the tools you installed. Here are the
 
 `# bundler --version` => Bundler version 2.3.24
 
-`# rvm env`
-`# gem env`
+`# rvm env` => too long to copy
+
+`# gem env` => MUCH TOO LONG to copy
