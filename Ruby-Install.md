@@ -54,25 +54,17 @@ The last command to run after using RVM to install Ruby is the `rvm use` command
 To save space on your hard drive, you can configure an option so Ruby Gems are installed without any documentation. This option is configured like this:
 
 `#  echo "gem: --no-document" > ~/.gemrc`
+
+## Update GEM 
+After the install, you can get the latest version of `gem`, `irb`, and `bundler` with the following command:
+
+` gem update --system`
+
 ## Verify Ruby install
 As a part of any setup, you need to verify the tools you installed. Here are the commands I used and I found an error. So I also document what I did to fix the error.
 
 `# which ruby` => /usr/share/rvm/rubies/ruby-2.7.2/bin/ruby
 
-`# ruby --version` => ruby 2.7.2p137 (2020-10-01 revision 5445e04352) [x86_64-linux]
-
-`# gem --version` => 3.0.9
-
-`# irb --version` => ERROR => `ruby-2.1.7: kernel_gem.rb:67:in `synchronize': deadlock; recursive locking (ThreadError)`
-
-`# bundler --version` => ERROR => `ruby-2.1.7: kernel_gem.rb:67:in `synchronize': deadlock; recursive locking (ThreadError)`
-
-### OOPS - Check showed a bug
-As I was checking the versions of the Ruby tools, I got an error for `irb` and `bundler` utilities. I did a Google search and found this fix:
- 
-`gem update --system` => install new version of gem and bundler
-
-### Ruby version
 `# ruby --version` => ruby 2.7.2p137 (2020-10-01 revision 5445e04352) [x86_64-linux]
 
 `# irb --version` => irb 1.2.6 (2020-09-14)
