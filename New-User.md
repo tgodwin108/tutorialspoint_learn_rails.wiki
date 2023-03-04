@@ -9,6 +9,6 @@ Steps to add a new SUDO user to Ubuntu Linux
     1. add the following for each new user
     1. `<USERNAME> ALL=(ALL) NOPASSWD:ALL`
     1. save the file
-1 verify the setup
+1. verify the setup
     1.
 
