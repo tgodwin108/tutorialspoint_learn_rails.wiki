@@ -29,6 +29,9 @@ This gave me the version, but also a warning that RVM was not listed first in my
 
 `# rvm -version` => rvm 1.29.12 (manual) by Michal Papis, Piotr Kuczynski, Wayne E. Seguin [https://rvm.io]
 
+### Turn off RVM Gemsets
+I use [Bundler](https://bundler.io/) to manage gem version. Perhaps RVM does a good job with [GEMSETS](https://rvm.io/gemsets), but I didn't take the time to learn it.  So, by default, I tell RVM to turn off its GEMSET logic
+`echo "export rvm_ignore_gemsets_flag=1" >> ~/.rvmrc`
 
 ## Install Ruby
 I wanted to install 2.7.2. When I used the command `rvm install 2.7` I got an error. I think the problem was that RVM needed a specific version of openssl to build parts of ruby 2.7.2. I ran this command `rvm pkg install openssl` and was told to use the `autolibs`option and not `pkg` option.
